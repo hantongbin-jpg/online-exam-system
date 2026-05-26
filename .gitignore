@@ -1,0 +1,42 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.snupkg
+project.lock.json
+*.nuget.props
+*.nuget.targets
+[Dd]ebug/
+[Rr]elease/
+
+## Node
+node_modules/
+frontend/dist/
+.env
+.env.local
+
+## IDE
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## SQL Server
+*.mdf
+*.ldf

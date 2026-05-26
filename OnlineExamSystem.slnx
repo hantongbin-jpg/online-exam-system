@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OnlineExamSystem.API/OnlineExamSystem.API.csproj" />
+    <Project Path="src/OnlineExamSystem.Data/OnlineExamSystem.Data.csproj" />
+    <Project Path="src/OnlineExamSystem.Services/OnlineExamSystem.Services.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OnlineExamSystem.Tests/OnlineExamSystem.Tests.csproj" />
+  </Folder>
+</Solution>
